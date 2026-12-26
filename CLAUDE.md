@@ -210,9 +210,12 @@ When exiting Plan Mode after making changes:
 
 ## Test Accounts
 
+The account numbers are placeholders. Look up the real one with
+`aws sts get-caller-identity --profile <profile> --query Account --output text`.
+
 | Profile | Account | IaC Tool |
 |---------|---------|----------|
-| lab-cf | 288761758972 | Shell + CloudFormation |
-| lab-cdk | 010526248743 | AWS CDK |
-| lab-terraform | 654654438809 | Terraform |
-| whchoitest | 061525506239 | CloudFormation (배포 테스트) |
+| lab-cf | 111111111111 | Shell + CloudFormation |
+| lab-cdk | 222222222222 | AWS CDK |
+| lab-terraform | 333333333333 | Terraform |
+| whchoitest | 123456789012 | CloudFormation (배포 테스트) |
